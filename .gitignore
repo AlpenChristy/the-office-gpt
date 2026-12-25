@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+train.txt
+val.txt
+test.txt
+*.parquet
+*.pt
+*.pth
