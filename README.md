@@ -1,6 +1,6 @@
 # The Office GPT Study
 
-A small PyTorch learning project, following Andrej Karpathy's
+A small PyTorch learning project by Alpen Christy, following Andrej Karpathy's
 [Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY). It trains a
 character-level **bigram baseline** and a **causal Transformer** on dialogue
 from *The Office*. The
@@ -45,6 +45,8 @@ inside a folder and pass `--data-dir` with that folder's path. Run
 
 ## Example output
 
+### Bigram baseline
+
 Actual excerpt from the original notebook after 10,000 updates:
 
 ```text
@@ -61,6 +63,16 @@ to **2.4961** and finished at **2.4785** sampled test loss.
 The bigram generates word-like fragments because each prediction sees a single
 previous character. The Transformer uses up to 128 characters of context by default. The self-attention section shows how to combine information
 from earlier positions in a sequence.
+
+### Transformer
+
+This sample came from the notebook after 4,000 training updates, with the
+prompt `Jim: ` and a sampling temperature of `0.5`. The sampled validation
+loss at the end of training was **1.6288**.
+
+```text
+Jim: I don't do here a the were are that there can the the at that want out as a looke to that pust the be to can my and to signer. I wask a who do the dreate of of the was and you this folly do so you say. [to head a the don't a bout to do the that t do
+```
 
 ## Data
 
