@@ -1,6 +1,6 @@
 # The Office GPT Study
 
-A small PyTorch learning project by Alpen Christy, following Andrej Karpathy's
+A small PyTorch learning project, following Andrej Karpathy's
 [Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY). It trains a
 character-level **bigram baseline** and a **causal Transformer** on dialogue
 from *The Office*. The
